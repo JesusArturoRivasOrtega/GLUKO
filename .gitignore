@@ -1,0 +1,36 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+app/google-services.json
+
+# Android Studio
+.idea/
+!.idea/codeStyles/
+
+# Web
+.env
+.env.*
+gluko-medico-web/node_modules/
+gluko-medico-web/dist/
+gluko-medico-web/.env
+gluko-medico-web/.env.*
+!gluko-medico-web/.env.example
+gluko-medico-web/tsconfig.tsbuildinfo
+
+# Logs and generated archives
+*.log
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local assistant/editor settings
+.claude/settings.local.json
